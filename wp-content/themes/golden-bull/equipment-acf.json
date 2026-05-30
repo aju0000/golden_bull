@@ -1,0 +1,252 @@
+{
+  "key": "group_equipment_fields",
+  "title": "Equipment Details",
+  "fields": [
+    {
+      "key": "field_product_name",
+      "label": "Product Name",
+      "name": "product_name",
+      "type": "text"
+    },
+    {
+      "key": "field_model_number",
+      "label": "Model Number",
+      "name": "model_number",
+      "type": "text"
+    },
+    {
+      "key": "field_product_category",
+      "label": "Product Category",
+      "name": "product_category",
+      "type": "select",
+      "choices": {
+        "cordless": "Cordless",
+        "power_tools": "Power Tools",
+        "accessories": "Accessories"
+      }
+    },
+    {
+      "key": "field_product_image",
+      "label": "Product Image",
+      "name": "product_image",
+      "type": "image",
+      "return_format": "array"
+    },
+    {
+      "key": "field_product_gallery",
+      "label": "Product Gallery",
+      "name": "product_gallery",
+      "type": "gallery"
+    },
+    {
+      "key": "field_short_description",
+      "label": "Short Description",
+      "name": "short_description",
+      "type": "textarea"
+    },
+    {
+      "key": "field_description",
+      "label": "Description",
+      "name": "description",
+      "type": "wysiwyg"
+    },
+    {
+      "key": "field_specifications",
+      "label": "Specifications",
+      "name": "specifications",
+      "type": "repeater",
+      "layout": "table",
+      "button_label": "Add Specification",
+      "sub_fields": [
+        {
+          "key": "field_spec_label",
+          "label": "Label",
+          "name": "spec_label",
+          "type": "text"
+        },
+        {
+          "key": "field_spec_value",
+          "label": "Value",
+          "name": "spec_value",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "key": "field_specifications_text",
+      "label": "Specifications (Copy & Paste / Textarea Editor)",
+      "name": "specifications_text",
+      "type": "textarea",
+      "instructions": "Paste all specifications here. <br>Format: <strong>Label: Value</strong> (e.g. <em>Voltage: 220V</em>), one per line.<br>To create a custom section sub-heading row, just write the section title on its own line (e.g. <em>--- DRILLING CAPACITY ---</em>).",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "",
+        "class": "",
+        "id": ""
+      },
+      "default_value": "",
+      "placeholder": "Voltage: 220V\nPower Input: 1200W\n\n--- DRILLING CAPACITY ---\nDrilling Capacity (Wood): 30mm\nDrilling Capacity (Steel): 13mm",
+      "rows": 12,
+      "new_lines": ""
+    },
+    {
+      "key": "field_specifications_rich",
+      "label": "Specifications (Rich Text & Media / Screenshot Paste)",
+      "name": "specifications_rich",
+      "type": "wysiwyg",
+      "instructions": "Paste screenshots of size charts/tables (directly using Ctrl+V), upload diagrams/media, or write custom formatted content here.",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "",
+        "class": "",
+        "id": ""
+      },
+      "default_value": "",
+      "tabs": "all",
+      "toolbar": "full",
+      "media_upload": 1,
+      "delay": 0
+    },
+    {
+      "key": "field_voltage",
+      "label": "Voltage",
+      "name": "voltage",
+      "type": "text"
+    },
+    {
+      "key": "field_power_input",
+      "label": "Power Input",
+      "name": "power_input",
+      "type": "text"
+    },
+    {
+      "key": "field_no_load_speed",
+      "label": "No Load Speed",
+      "name": "no_load_speed",
+      "type": "text"
+    },
+    {
+      "key": "field_torque",
+      "label": "Torque",
+      "name": "torque",
+      "type": "text"
+    },
+    {
+      "key": "field_battery_capacity",
+      "label": "Battery Capacity",
+      "name": "battery_capacity",
+      "type": "text"
+    },
+    {
+      "key": "field_drill_diameter",
+      "label": "Drill Diameter",
+      "name": "drill_diameter",
+      "type": "text"
+    },
+    {
+      "key": "field_impact_rate",
+      "label": "Impact Rate",
+      "name": "impact_rate",
+      "type": "text"
+    },
+    {
+      "key": "field_max_cutting_depth",
+      "label": "Max Cutting Depth",
+      "name": "max_cutting_depth",
+      "type": "text"
+    },
+    {
+      "key": "field_max_cutting_capacity",
+      "label": "Max Cutting Capacity",
+      "name": "max_cutting_capacity",
+      "type": "text"
+    },
+    {
+      "key": "field_drilling_capacity_wood",
+      "label": "Drilling Capacity (Wood)",
+      "name": "drilling_capacity_wood",
+      "type": "text"
+    },
+    {
+      "key": "field_drilling_capacity_steel",
+      "label": "Drilling Capacity (Steel)",
+      "name": "drilling_capacity_steel",
+      "type": "text"
+    },
+    {
+      "key": "field_drilling_capacity_aluminium",
+      "label": "Drilling Capacity (Aluminium)",
+      "name": "drilling_capacity_aluminium",
+      "type": "text"
+    },
+    {
+      "key": "field_application",
+      "label": "Application",
+      "name": "application",
+      "type": "text"
+    },
+    {
+      "key": "field_material",
+      "label": "Material",
+      "name": "material",
+      "type": "text"
+    },
+    {
+      "key": "field_size",
+      "label": "Size",
+      "name": "size",
+      "type": "text"
+    },
+    {
+      "key": "field_weight",
+      "label": "Weight",
+      "name": "weight",
+      "type": "text"
+    },
+    {
+      "key": "field_warranty",
+      "label": "Warranty",
+      "name": "warranty",
+      "type": "text"
+    },
+    {
+      "key": "field_price",
+      "label": "Price",
+      "name": "price",
+      "type": "text"
+    },
+    {
+      "key": "field_enquiry_button_text",
+      "label": "Enquiry Button Text",
+      "name": "enquiry_button_text",
+      "type": "text",
+      "default_value": "Enquire Now"
+    },
+    {
+      "key": "field_whatsapp_number",
+      "label": "WhatsApp Number",
+      "name": "whatsapp_number",
+      "type": "text"
+    },
+    {
+      "key": "field_download_catalog",
+      "label": "Download Catalog",
+      "name": "download_catalog",
+      "type": "file"
+    }
+  ],
+  "location": [
+    [
+      {
+        "param": "post_type",
+        "operator": "==",
+        "value": "equipment"
+      }
+    ]
+  ],
+  "position": "normal",
+  "style": "default",
+  "active": true
+}

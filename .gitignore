@@ -1,0 +1,37 @@
+# WordPress Gitignore
+wp-config.php
+wp-content/uploads/
+wp-content/upgrade/
+wp-content/cache/
+wp-content/updraft/
+wp-content/plugins/akismet/
+wp-content/plugins/hello.php
+
+# Logs and databases
+*.log
+*.sql
+*.sqlite
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+
+# Dependencies
+node_modules/
+vendor/
+
+# Backups
+wp-content/ai1wm-backups/
+wp-content/uploads.zip
+*.zip
+
+

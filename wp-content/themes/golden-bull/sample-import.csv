@@ -1,0 +1,19 @@
+Product Name,Model Number,Category,Short Description,Description,Main Image URL,Gallery Image URLs (comma separated),Voltage,Power Input,Speed,Torque,Battery Capacity,Weight,Price,Specifications Text
+BG-CD-12V Cordless Drill,BG-CD-12V,Cordless,"Versatile drill for DIY.","Detailed description of the cordless drill with long text here...","https://images.unsplash.com/photo-1504148455328-c376907d081c?auto=format&fit=crop&q=80&w=1000","https://images.unsplash.com/photo-1581244277943-fe4a9c777189?auto=format&fit=crop&w=1000,https://images.unsplash.com/photo-1572981779307-38b8cabb2407?auto=format&fit=crop&w=1000",12V,300W,1500RPM,30Nm,2.0Ah,1.2kg,49.99,"--- MOTOR SPECIFICATIONS ---
+Voltage: 12V
+Power Input: 300W
+No Load Speed: 0-1500 RPM
+Max Torque: 30 Nm
+
+--- BATTERY SYSTEM ---
+Battery Capacity: 2.0 Ah
+Battery Type: Li-Ion"
+BG-HD-20V Hammer Drill,BG-HD-20V,Power Tools,"Heavy duty hammer drill.","Powerful hammer drill for concrete and brick...","https://images.unsplash.com/photo-1572981779307-38b8cabb2407?auto=format&fit=crop&q=80&w=1000","",20V,800W,2500RPM,60Nm,4.0Ah,2.5kg,89.99,"--- MOTOR SPECIFICATIONS ---
+Voltage: 20V
+Power Input: 800W
+No Load Speed: 0-2500 RPM
+Max Torque: 60 Nm
+
+--- BATTERY SYSTEM ---
+Battery Capacity: 4.0 Ah
+Weight: 2.5 kg"
